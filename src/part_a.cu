@@ -1,4 +1,3 @@
-// Part A: SHA-256 primitives on one million elements (CPU vs GPU)
 #include <cstdio>
 #include <cstdlib>
 #include <cstdint>

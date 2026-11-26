@@ -3,7 +3,6 @@
 SHA-256 core functions (Ch, Maj, Σ0, Σ1, σ0, σ1) on the GPU with CPU verification,
 plus a toy proof-of-work nonce search using `atomicMin`.
 
-> Educational only: the toy hash in Part B is NOT secure.
 
 ## Structure
 - `include/cuda_utils.cuh` : CUDA_CHECK macro

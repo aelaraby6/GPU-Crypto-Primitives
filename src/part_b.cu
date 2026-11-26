@@ -1,4 +1,3 @@
-// Part B: Toy Proof-of-Work (simple hash for learning, NOT secure!)
 #include <cstdio>
 #include <cstdint>
 #include "cuda_utils.cuh"
